@@ -1,44 +1,37 @@
-# gpt-image-prompt-workflow
+# agent-skills-finder
 
-Try GPT Image 2 free with an image generator built for prompts, templates, reference images, posters, ads, infographics, and reusable visual drafts.
+Agent Skills Finder is a searchable directory for discovering agent skills before you install them.
 
-## What This Project Demonstrates
+It helps Claude Code, Codex, Cursor, OpenClaw, and similar agent users inspect real `SKILL.md` files, compare install commands, review file trees, and check community signals before enabling a third-party skill.
 
-This repository is a minimal public-facing demo for the live product at [https://gpt-image-prompt.com/](https://gpt-image-prompt.com/). It captures the product narrative, the most visible capabilities, and the main entry points exposed on the website without publishing the private production source code.
+## What This Repository Demonstrates
 
-## Core Features
+This repository is a lightweight public README demo for the live product at [https://agentskillsfinder.com/?utm_source=target_5_github_public_readme_repo](https://agentskillsfinder.com/?utm_source=target_5_github_public_readme_repo).
 
-- Palmistry Prompts
-- Biomimicry Concepts
-- Silk Embroidery Birds
-- Travel Memory Posters
-- Evolution Infographics
-- Return through history
+It is meant to give developers a simple public reference point for what the site does without exposing the private production codebase.
 
-## Key Pages
+## What You Can Do On The Live Site
 
-- `/` - Try GPT Image 2 free with an image generator built for prompts, templates, reference images, posters, ads, infographics, and reusable...
-- `/pricing` - Start free, then upgrade for more GPT Image 2 generations.
-- `/templates/biomimicry-product-concepts` - Use biomimicry product concept GPT Image 2 prompts to turn natural structures into editable product boards, diagrams, and refined design...
+- Search agent skills by workflow, category, tags, and keywords.
+- Open skill detail pages and inspect the actual `SKILL.md`, install command, and file tree.
+- Compare favorites, ratings, comments, and related skills before installing.
+- Save useful skills and organize them into reusable collections.
+- Submit public GitHub skill repos, skill directories, or direct `SKILL.md` URLs for inclusion.
+
+## Why This Exists
+
+Many agent skills are still discovered through scattered GitHub repositories, screenshots, and chat recommendations. That makes installation easy to rush and evaluation easy to skip.
+
+Agent Skills Finder is built to make the inspection step faster, so users can understand what a skill includes before they copy an install command into a real workspace.
 
 ## Live Site
 
-- Production URL: [https://gpt-image-prompt.com/](https://gpt-image-prompt.com/)
-- GPT Image 2 generator: [https://gpt-image-prompt.com/model/gpt-image-2](https://gpt-image-prompt.com/model/gpt-image-2)
-- Prompt template library: [https://gpt-image-prompt.com/template](https://gpt-image-prompt.com/template)
-
-## Why It Exists
-
-GPT Image Prompt helps teams move from one-off image prompts to reusable visual workflows. The live site combines a GPT Image 2 generator, prompt examples, template categories, reference-image iteration, history, saved prompts, and shareable results for common marketing, product, and content visuals.
+- Directory homepage: [https://agentskillsfinder.com/?utm_source=target_5_github_public_readme_repo](https://agentskillsfinder.com/?utm_source=target_5_github_public_readme_repo)
 
 ## Public Demo Scope
 
-This repository is intentionally small. It exists to make the project easy to discover, share, and reference publicly while keeping the full production implementation private.
-
-## Usage Note
-
-Use this repository as a lightweight public landing point for the project. The README summarizes what visitors can verify from the live site, and `src/` is kept empty on purpose so future public examples can be added later.
+This repository is intentionally minimal. It exists as a public-facing README asset for discovery, sharing, and search visibility. It does not contain the private production implementation.
 
 ## Disclaimer
 
-This repository is a simplified public demo derived from visible product pages only. It does not contain the private production codebase, internal services, hidden features, or any confidential implementation details.
+This is an independent directory for discovering and evaluating third-party agent skills. It is not an official marketplace or endorsement layer for every listed skill. Users should still review third-party code, instructions, and permissions before installing anything.
